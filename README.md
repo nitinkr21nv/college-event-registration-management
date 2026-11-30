@@ -93,20 +93,3 @@ A full-stack web platform where university administrators and event organizers c
    npm run build
    npm start
    ```
-
----
-
-## Deploying Live (Free Cloud Hosting with Render + MongoDB Atlas)
-
-Because the Express backend automatically serves the production `frontend/dist` build, you can deploy the entire full-stack site as **one free Web Service**:
-
-1. **Create a Free MongoDB Atlas Database**:
-   - Sign up at [mongodb.com/atlas](https://www.mongodb.com/cloud/atlas) and create a free **M0** cluster.
-   - Create a database user (username + password) and in **Network Access**, allow access from anywhere (`0.0.0.0/0`).
-   - Copy your connection string (`mongodb+srv://<user>:<password>@cluster0.xxxx.mongodb.net/campuspulse_db`).
-2. **Push Code to GitHub**:
-   - Push this repository to GitHub (`git push -u origin main`).
-3. **Deploy on Render**:
-   - Sign in at [render.com](https://render.com) with GitHub -> **New +** -> **Blueprint** (or **Web Service**) and select your repo (`render.yaml` is already included!).
-   - Set environment variable `MONGO_URI` to your MongoDB Atlas connection string.
-   - Render runs `npm run render-build` and `npm start`. On first boot, the server automatically seeds the 60 events, 28 users, and registrations into Atlas!
