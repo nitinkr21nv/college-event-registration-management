@@ -1,50 +1,45 @@
-# Mohandas College Event & Registration Management System
+# CampusPulse — University Event & Registration Platform
 
-A full-stack MERN (**MongoDB, Express.js, React, Node.js**) platform where college administrators and event organizers create and manage campus events, and students discover events, register with seat/deadline validation, obtain QR entry passes, earn learning hours & certificates, and manage bookings.
+A full-stack web platform where university administrators and event organizers create and manage campus events, and students discover events, register with live seat & deadline validation, obtain QR entry passes, earn learning hours & certificates, and manage bookings.
 
 ## Key Features
 
-### Core Assignment Requirements (All 27 Fulfilled)
-- **Authentication & Role-Based Access Control (`student`, `organizer`, `admin`)**:
-  - Student registration and login (`POST /api/auth/register`, `POST /api/auth/login`)
-  - Passwords hashed with `bcryptjs` (`genSalt(10)`)
-  - Stateless JWT Bearer authentication (`jsonwebtoken`)
-- **Event Management**:
-  - Create events with `title`, `description`, `venue`, `date`, `registrationDeadline`, `maxCapacity`, `category`, `level`, `tags`, `learningHours`, and `agenda`
-  - Update or cancel events (`PUT /api/events/:id`, `PATCH /api/events/:id/cancel`)
-  - Display upcoming, past, and cancelled events (`GET /api/events`)
-  - Search events by title, category, date, venue, tags, or difficulty level
-  - Strictly restricted to `organizer` (for events they own) and `admin`
-- **Event Registration & Validation**:
-  - Students register for upcoming events (`POST /api/events/:id/register`)
-  - Duplicate registration prevention (`409 Conflict`)
-  - Deadline enforcement (`400 Bad Request` when deadline passed)
-  - Capacity enforcement (`400 Bad Request` when event is full)
-  - Students can view only their own registrations (`GET /api/registrations/my`) and cancel when permitted (`DELETE /api/registrations/:id`)
-- **Organizer Dashboard APIs**:
-  - Retrieve registered students (`GET /api/events/:id/registrations`), restricted to the event's organizer or admin
-  - Track total registrations, available seats, and live registration status (`open`, `full`, `closed`, `cancelled`, `completed`)
-  - Search registered students by name, email, username, student ID, or ticket code
-  - Check in attendees (`PATCH /api/events/:id/registrations/:regId/attendance`) and export attendee rosters to CSV
+### Authentication & Role-Based Access (`student`, `organizer`, `admin`)
+- Student registration and login (`POST /api/auth/register`, `POST /api/auth/login`)
+- Passwords hashed with `bcryptjs` (`genSalt(10)`)
+- Stateless JWT Bearer authentication (`jsonwebtoken`)
 
-### Extra Features & Seeded Data
-- **60 Realistic College Events** seeded into MongoDB (`college_events_db`) across 8 categories (`Technology`, `Cultural`, `Sports`, `Workshop`, `Seminar`, `Hackathon`, `Arts`, `Career`), including upcoming featured events, past completed events, an intentionally full event (`20/20`), an intentionally deadline-closed event, and cancelled events.
-- **28 Seeded Users** (1 Admin, 6 Faculty/Club Organizers, 21 Students) and **960+ Registrations**.
-- **QR Digital Event Passes** (`TicketModal`) with printable ticket codes.
-- **Verifiable Digital Certificates & Learning Hours** (`CertificateModal`) earned upon attendance check-in.
-- **Interactive Event Calendar** plotting all 60 events by date.
-- **Real-Time Notifications Center** for booking confirmations, cancellations, reminders, and certificates.
-- **Admin Console** with category analytics, top events, and user role management.
+### Event Management
+- Create events with `title`, `description`, `venue`, `date`, `registrationDeadline`, `maxCapacity`, `category`, `level`, `tags`, `learningHours`, and `agenda`
+- Update or cancel events (`PUT /api/events/:id`, `PATCH /api/events/:id/cancel`)
+- Display upcoming, past, and cancelled events (`GET /api/events`)
+- Search events by title, category, date, venue, tags, or difficulty level
+- Restricted to `organizer` (for events they own) and `admin`
+
+### Event Registration & Validation
+- Students register for upcoming events (`POST /api/events/:id/register`)
+- Duplicate registration prevention (`409 Conflict`)
+- Deadline enforcement (`400 Bad Request` when deadline passed)
+- Capacity enforcement (`400 Bad Request` when event is full)
+- Students view only their own registrations (`GET /api/registrations/my`) and cancel when permitted (`DELETE /api/registrations/:id`)
+- Printable **QR Digital Event Passes** and **Verified Participation Certificates**
+
+### Organizer Studio & Admin Console
+- Retrieve registered students (`GET /api/events/:id/registrations`), restricted to the event's organizer or admin
+- Track total registrations, available seats, and live registration status (`open`, `full`, `closed`, `cancelled`, `completed`)
+- Search registered students by name, email, username, student ID, or ticket code
+- Check in attendees (`PATCH /api/events/:id/registrations/:regId/attendance`) and export attendee rosters to CSV
+- Admin analytics dashboard and user role management (`GET /api/admin/analytics`, `GET /api/admin/users`)
 
 ---
 
-## Demo Accounts (Pre-Seeded)
+## Pre-Seeded Dataset (60 Events, 28 Users, 968 Registrations)
 
 | Role | Email | Password |
 | :--- | :--- | :--- |
-| **Student** | `gandharvkrishna94@mohandas.edu` | `Student@123` |
-| **Organizer** | `sarah.johnson@mohandas.edu` | `Organizer@123` |
-| **Admin** | `admin@mohandas.edu` | `Admin@123` |
+| **Student** | `gandharvkrishna94@campuspulse.edu` | `Student@123` |
+| **Organizer** | `sarah.johnson@campuspulse.edu` | `Organizer@123` |
+| **Admin** | `admin@campuspulse.edu` | `Admin@123` |
 
 ---
 
@@ -56,7 +51,7 @@ A full-stack MERN (**MongoDB, Express.js, React, Node.js**) platform where colle
 | `POST` | `/api/auth/login` | Public | Login & receive JWT token |
 | `GET` | `/api/auth/me` | Authenticated | Current user profile & dashboard KPIs |
 | `POST` | `/api/events` | Organizer, Admin | Create an event |
-| `GET` | `/api/events` | Public / Optional Auth | List, search & filter events (`search`, `category`, `date`, `timeframe`, `page`, `limit`) |
+| `GET` | `/api/events` | Public / Optional Auth | List, search & filter events |
 | `GET` | `/api/events/:id` | Public / Optional Auth | Get single event details & seat status |
 | `PUT` | `/api/events/:id` | Event Owner / Admin | Update or cancel an event |
 | `PATCH` | `/api/events/:id/cancel` | Event Owner / Admin | Cancel an event and notify attendees |
@@ -77,25 +72,41 @@ A full-stack MERN (**MongoDB, Express.js, React, Node.js**) platform where colle
 ## Running Locally
 
 1. Ensure MongoDB is running on `mongodb://127.0.0.1:27017/college_events_db`.
-2. Install dependencies for both backend and frontend:
+2. Install dependencies:
    ```bash
    npm run install:all
    ```
-3. Copy `backend/.env.example` to `backend/.env` and customize `JWT_SECRET` if needed:
+3. Copy `backend/.env.example` to `backend/.env`:
    ```bash
    cp backend/.env.example backend/.env
    ```
-4. Seed the database with 60 events, 28 users, and registrations:
+4. Seed the database:
    ```bash
    npm run seed
    ```
-5. Run the automated API integration tests:
+5. Run API integration tests:
    ```bash
    npm test
    ```
-6. Build the frontend & start the full-stack server on `http://localhost:5000`:
+6. Build & start on `http://localhost:5000`:
    ```bash
    npm run build
    npm start
    ```
-   Or run backend (`npm run dev:backend`) and Vite dev server (`npm run dev:frontend`) separately during development.
+
+---
+
+## Deploying Live (Free Cloud Hosting with Render + MongoDB Atlas)
+
+Because the Express backend automatically serves the production `frontend/dist` build, you can deploy the entire full-stack site as **one free Web Service**:
+
+1. **Create a Free MongoDB Atlas Database**:
+   - Sign up at [mongodb.com/atlas](https://www.mongodb.com/cloud/atlas) and create a free **M0** cluster.
+   - Create a database user (username + password) and in **Network Access**, allow access from anywhere (`0.0.0.0/0`).
+   - Copy your connection string (`mongodb+srv://<user>:<password>@cluster0.xxxx.mongodb.net/campuspulse_db`).
+2. **Push Code to GitHub**:
+   - Push this repository to GitHub (`git push -u origin main`).
+3. **Deploy on Render**:
+   - Sign in at [render.com](https://render.com) with GitHub -> **New +** -> **Blueprint** (or **Web Service**) and select your repo (`render.yaml` is already included!).
+   - Set environment variable `MONGO_URI` to your MongoDB Atlas connection string.
+   - Render runs `npm run render-build` and `npm start`. On first boot, the server automatically seeds the 60 events, 28 users, and registrations into Atlas!

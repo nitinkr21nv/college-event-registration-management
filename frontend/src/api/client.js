@@ -2,12 +2,12 @@ const API_BASE = '/api';
 
 class ApiClient {
   getToken() {
-    return localStorage.getItem('mohandas_token');
+    return localStorage.getItem('campuspulse_token');
   }
 
   setToken(token) {
-    if (token) localStorage.setItem('mohandas_token', token);
-    else localStorage.removeItem('mohandas_token');
+    if (token) localStorage.setItem('campuspulse_token', token);
+    else localStorage.removeItem('campuspulse_token');
   }
 
   async request(endpoint, options = {}) {

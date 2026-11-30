@@ -52,7 +52,7 @@ async function runTests() {
       assert.ok(data.counts.events >= 60, `Expected >=60 events, got ${data.counts.events}`);
     });
 
-    const uniqueEmail = `test.student.${Date.now()}@mohandas.edu`;
+    const uniqueEmail = `test.student.${Date.now()}@campuspulse.edu`;
     let studentToken = '';
     let studentId = '';
 
@@ -110,14 +110,14 @@ async function runTests() {
     await test('5. Organizer logins succeed', async () => {
       const r1 = await req('/auth/login', {
         method: 'POST',
-        body: JSON.stringify({ email: 'sarah.johnson@mohandas.edu', password: 'Organizer@123' }),
+        body: JSON.stringify({ email: 'sarah.johnson@campuspulse.edu', password: 'Organizer@123' }),
       });
       assert.equal(r1.status, 200);
       orgToken1 = r1.data.token;
 
       const r2 = await req('/auth/login', {
         method: 'POST',
-        body: JSON.stringify({ email: 'cultural@mohandas.edu', password: 'Organizer@123' }),
+        body: JSON.stringify({ email: 'cultural@campuspulse.edu', password: 'Organizer@123' }),
       });
       assert.equal(r2.status, 200);
       orgToken2 = r2.data.token;
@@ -291,7 +291,7 @@ async function runTests() {
     await test('15. DELETE /api/registrations/:id cancels own registration & blocks others', async () => {
       const demoLogin = await req('/auth/login', {
         method: 'POST',
-        body: JSON.stringify({ email: 'gandharvkrishna94@mohandas.edu', password: 'Student@123' }),
+        body: JSON.stringify({ email: 'gandharvkrishna94@campuspulse.edu', password: 'Student@123' }),
       });
       const otherStudentToken = demoLogin.data.token;
 

@@ -1,7 +1,7 @@
 {
   "name": "college-event-management-backend",
   "version": "1.0.0",
-  "description": "Backend API for Mohandas College Event & Registration Management System",
+  "description": "Backend API for CampusPulse University Event & Registration Platform",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",

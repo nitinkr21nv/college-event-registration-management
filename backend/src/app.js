@@ -41,7 +41,7 @@ app.get('/api/health', async (req, res) => {
   }
   res.status(dbReady ? 200 : 503).json({
     success: dbReady,
-    service: 'Mohandas College Event & Registration Management API',
+    service: 'CampusPulse University Event & Registration API',
     database: dbReady ? 'connected' : 'disconnected',
     counts,
     timestamp: new Date().toISOString(),

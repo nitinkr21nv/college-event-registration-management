@@ -87,14 +87,14 @@ const register = async (req, res, next) => {
       role: 'student', // Public signup always creates a student account
       department: department || 'Computer Science & Engineering',
       year: year || '1st Year',
-      studentId: studentId || `MOH-${new Date().getFullYear()}-${Math.floor(1000 + Math.random() * 9000)}`,
+      studentId: studentId || `CP-${new Date().getFullYear()}-${Math.floor(1000 + Math.random() * 9000)}`,
       phone: phone || '',
       avatarColor,
     });
 
     await Notification.create({
       user: user._id,
-      title: 'Welcome to Mohandas Event System!',
+      title: 'Welcome to CampusPulse!',
       message: 'Your student account is ready. Browse upcoming workshops, hackathons, and cultural fests.',
       type: 'system',
     });

@@ -21,7 +21,7 @@ const generateTicketCode = (eventCode = 'EVT') => {
   const prefix = (eventCode || 'EVT').replace(/[^A-Z0-9]/gi, '').slice(0, 4).toUpperCase() || 'EVT';
   const rand = Math.random().toString(36).substring(2, 8).toUpperCase();
   const ts = Date.now().toString(36).slice(-4).toUpperCase();
-  return `MOH-${prefix}-${ts}${rand}`;
+  return `CP-${prefix}-${ts}${rand}`;
 };
 
 const generateCertificateCode = (eventCode = 'EVT') => {

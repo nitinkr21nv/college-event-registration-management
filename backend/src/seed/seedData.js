@@ -88,7 +88,7 @@ const EVENT_CATALOG = [
     targetCount: 38,
   },
   {
-    title: 'Mohandas HackFest 24-Hour Challenge',
+    title: 'CampusPulse HackFest 24-Hour Challenge',
     shortCode: 'HF',
     subtitle: 'Build innovative software & hardware prototypes in 24 hours with mentors.',
     description: 'Form teams of 2-4 students to tackle real-world tracks in FinTech, Campus Sustainability, HealthTech, and EdTech. Includes midnight snacks, cloud credits, and ₹75,000 in prizes.',
@@ -731,7 +731,7 @@ const EVENT_CATALOG = [
     title: 'Table Tennis Varsity Selection Trials',
     shortCode: 'TT',
     subtitle: 'Open campus rankings and inter-university squad selections.',
-    description: 'Best-of-5 11-point matches across 6 Olympic tables. Top 8 players qualify for the Mohandas Varsity Team.',
+    description: 'Best-of-5 11-point matches across 6 Olympic tables. Top 8 players qualify for the CampusPulse Varsity Team.',
     category: 'Sports',
     level: 'Intermediate',
     venue: 'Indoor Sports Complex - Hall B',
@@ -936,7 +936,7 @@ const EVENT_CATALOG = [
     title: 'Autumn Marathon & 5K Campus Run',
     shortCode: 'MR',
     subtitle: 'Early morning 5K fitness run supporting student mental wellness.',
-    description: 'Over 180 runners completed the scenic 5K loop around Mohandas Lake with timing chips and finisher medals.',
+    description: 'Over 180 runners completed the scenic 5K loop around CampusPulse Lake with timing chips and finisher medals.',
     category: 'Sports',
     level: 'All Levels',
     venue: 'Campus Main Gate Track',
@@ -1156,7 +1156,7 @@ const EVENT_CATALOG = [
     title: 'Alumni Founders Fireside Chat',
     shortCode: 'AF',
     subtitle: 'Candid stories on bootstrapping, pivots, and scaling SaaS products.',
-    description: 'Three Mohandas alumni founders shared lessons from their first 100 customers to Series A growth.',
+    description: 'Three CampusPulse alumni founders shared lessons from their first 100 customers to Series A growth.',
     category: 'Seminar',
     level: 'All Levels',
     venue: 'E-Cell Seminar Hall',
@@ -1235,27 +1235,27 @@ const EVENT_CATALOG = [
 ];
 
 const STUDENTS_DATA = [
-  { name: 'Gandharv Krishna', username: 'gandharvkrishna94', email: 'gandharvkrishna94@mohandas.edu', department: 'Computer Science & Engineering', year: '3rd Year', studentId: 'MOH-2024-0094', avatarColor: '#10B981' },
-  { name: 'Aarav Sharma', username: 'aarav.sharma', email: 'aarav.sharma@mohandas.edu', department: 'Computer Science & Engineering', year: '3rd Year', studentId: 'MOH-2024-0102', avatarColor: '#3B82F6' },
-  { name: 'Diya Patel', username: 'diya.patel', email: 'diya.patel@mohandas.edu', department: 'AI & Data Science', year: '2nd Year', studentId: 'MOH-2025-0218', avatarColor: '#8B5CF6' },
-  { name: 'Rohan Nair', username: 'rohan.nair', email: 'rohan.nair@mohandas.edu', department: 'Electronics & Communication', year: '4th Year', studentId: 'MOH-2023-0041', avatarColor: '#F59E0B' },
-  { name: 'Ananya Iyer', username: 'ananya.iyer', email: 'ananya.iyer@mohandas.edu', department: 'Computer Science & Engineering', year: '2nd Year', studentId: 'MOH-2025-0189', avatarColor: '#EC4899' },
-  { name: 'Kabir Malhotra', username: 'kabir.malhotra', email: 'kabir.malhotra@mohandas.edu', department: 'Information Technology', year: '3rd Year', studentId: 'MOH-2024-0311', avatarColor: '#06B6D4' },
-  { name: 'Meera Krishnan', username: 'meera.krishnan', email: 'meera.krishnan@mohandas.edu', department: 'Mechanical Engineering', year: '4th Year', studentId: 'MOH-2023-0155', avatarColor: '#10B981' },
-  { name: 'Siddharth Rao', username: 'siddharth.rao', email: 'siddharth.rao@mohandas.edu', department: 'AI & Data Science', year: '3rd Year', studentId: 'MOH-2024-0274', avatarColor: '#6366F1' },
-  { name: 'Priya Menon', username: 'priya.menon', email: 'priya.menon@mohandas.edu', department: 'Computer Science & Engineering', year: '1st Year', studentId: 'MOH-2026-0019', avatarColor: '#F43F5E' },
-  { name: 'Vivaan Gupta', username: 'vivaan.gupta', email: 'vivaan.gupta@mohandas.edu', department: 'Information Technology', year: '2nd Year', studentId: 'MOH-2025-0402', avatarColor: '#0EA5E9' },
-  { name: 'Ishita Verma', username: 'ishita.verma', email: 'ishita.verma@mohandas.edu', department: 'MBA Tech Management', year: '2nd Year', studentId: 'MOH-2025-0512', avatarColor: '#A855F7' },
-  { name: 'Aditya Kulkarni', username: 'aditya.kulkarni', email: 'aditya.kulkarni@mohandas.edu', department: 'Electronics & Communication', year: '3rd Year', studentId: 'MOH-2024-0198', avatarColor: '#14B8A6' },
-  { name: 'Sneha Reddy', username: 'sneha.reddy', email: 'sneha.reddy@mohandas.edu', department: 'Computer Science & Engineering', year: '4th Year', studentId: 'MOH-2023-0087', avatarColor: '#EAB308' },
-  { name: 'Arjun Deshmukh', username: 'arjun.deshmukh', email: 'arjun.deshmukh@mohandas.edu', department: 'Civil Engineering', year: '2nd Year', studentId: 'MOH-2025-0334', avatarColor: '#3B82F6' },
-  { name: 'Niharika Joshi', username: 'niharika.joshi', email: 'niharika.joshi@mohandas.edu', department: 'AI & Data Science', year: '1st Year', studentId: 'MOH-2026-0063', avatarColor: '#EC4899' },
-  { name: 'Devansh Kapoor', username: 'devansh.kapoor', email: 'devansh.kapoor@mohandas.edu', department: 'Information Technology', year: '3rd Year', studentId: 'MOH-2024-0445', avatarColor: '#10B981' },
-  { name: 'Tanvi Saxena', username: 'tanvi.saxena', email: 'tanvi.saxena@mohandas.edu', department: 'Computer Science & Engineering', year: '2nd Year', studentId: 'MOH-2025-0290', avatarColor: '#8B5CF6' },
-  { name: 'Karanveer Singh', username: 'karanveer.singh', email: 'karanveer.singh@mohandas.edu', department: 'Mechanical Engineering', year: '3rd Year', studentId: 'MOH-2024-0377', avatarColor: '#F97316' },
-  { name: 'Riya Chatterjee', username: 'riya.chatterjee', email: 'riya.chatterjee@mohandas.edu', department: 'Electronics & Communication', year: '1st Year', studentId: 'MOH-2026-0115', avatarColor: '#06B6D4' },
-  { name: 'Pranav Bansal', username: 'pranav.bansal', email: 'pranav.bansal@mohandas.edu', department: 'Computer Science & Engineering', year: '4th Year', studentId: 'MOH-2023-0221', avatarColor: '#4F46E5' },
-  { name: 'Zoya Khan', username: 'zoya.khan', email: 'zoya.khan@mohandas.edu', department: 'MBA Tech Management', year: '1st Year', studentId: 'MOH-2026-0148', avatarColor: '#DB2777' },
+  { name: 'Gandharv Krishna', username: 'gandharvkrishna94', email: 'gandharvkrishna94@campuspulse.edu', department: 'Computer Science & Engineering', year: '3rd Year', studentId: 'CP-2024-0094', avatarColor: '#10B981' },
+  { name: 'Aarav Sharma', username: 'aarav.sharma', email: 'aarav.sharma@campuspulse.edu', department: 'Computer Science & Engineering', year: '3rd Year', studentId: 'CP-2024-0102', avatarColor: '#3B82F6' },
+  { name: 'Diya Patel', username: 'diya.patel', email: 'diya.patel@campuspulse.edu', department: 'AI & Data Science', year: '2nd Year', studentId: 'CP-2025-0218', avatarColor: '#8B5CF6' },
+  { name: 'Rohan Nair', username: 'rohan.nair', email: 'rohan.nair@campuspulse.edu', department: 'Electronics & Communication', year: '4th Year', studentId: 'CP-2023-0041', avatarColor: '#F59E0B' },
+  { name: 'Ananya Iyer', username: 'ananya.iyer', email: 'ananya.iyer@campuspulse.edu', department: 'Computer Science & Engineering', year: '2nd Year', studentId: 'CP-2025-0189', avatarColor: '#EC4899' },
+  { name: 'Kabir Malhotra', username: 'kabir.malhotra', email: 'kabir.malhotra@campuspulse.edu', department: 'Information Technology', year: '3rd Year', studentId: 'CP-2024-0311', avatarColor: '#06B6D4' },
+  { name: 'Meera Krishnan', username: 'meera.krishnan', email: 'meera.krishnan@campuspulse.edu', department: 'Mechanical Engineering', year: '4th Year', studentId: 'CP-2023-0155', avatarColor: '#10B981' },
+  { name: 'Siddharth Rao', username: 'siddharth.rao', email: 'siddharth.rao@campuspulse.edu', department: 'AI & Data Science', year: '3rd Year', studentId: 'CP-2024-0274', avatarColor: '#6366F1' },
+  { name: 'Priya Menon', username: 'priya.menon', email: 'priya.menon@campuspulse.edu', department: 'Computer Science & Engineering', year: '1st Year', studentId: 'CP-2026-0019', avatarColor: '#F43F5E' },
+  { name: 'Vivaan Gupta', username: 'vivaan.gupta', email: 'vivaan.gupta@campuspulse.edu', department: 'Information Technology', year: '2nd Year', studentId: 'CP-2025-0402', avatarColor: '#0EA5E9' },
+  { name: 'Ishita Verma', username: 'ishita.verma', email: 'ishita.verma@campuspulse.edu', department: 'MBA Tech Management', year: '2nd Year', studentId: 'CP-2025-0512', avatarColor: '#A855F7' },
+  { name: 'Aditya Kulkarni', username: 'aditya.kulkarni', email: 'aditya.kulkarni@campuspulse.edu', department: 'Electronics & Communication', year: '3rd Year', studentId: 'CP-2024-0198', avatarColor: '#14B8A6' },
+  { name: 'Sneha Reddy', username: 'sneha.reddy', email: 'sneha.reddy@campuspulse.edu', department: 'Computer Science & Engineering', year: '4th Year', studentId: 'CP-2023-0087', avatarColor: '#EAB308' },
+  { name: 'Arjun Deshmukh', username: 'arjun.deshmukh', email: 'arjun.deshmukh@campuspulse.edu', department: 'Civil Engineering', year: '2nd Year', studentId: 'CP-2025-0334', avatarColor: '#3B82F6' },
+  { name: 'Niharika Joshi', username: 'niharika.joshi', email: 'niharika.joshi@campuspulse.edu', department: 'AI & Data Science', year: '1st Year', studentId: 'CP-2026-0063', avatarColor: '#EC4899' },
+  { name: 'Devansh Kapoor', username: 'devansh.kapoor', email: 'devansh.kapoor@campuspulse.edu', department: 'Information Technology', year: '3rd Year', studentId: 'CP-2024-0445', avatarColor: '#10B981' },
+  { name: 'Tanvi Saxena', username: 'tanvi.saxena', email: 'tanvi.saxena@campuspulse.edu', department: 'Computer Science & Engineering', year: '2nd Year', studentId: 'CP-2025-0290', avatarColor: '#8B5CF6' },
+  { name: 'Karanveer Singh', username: 'karanveer.singh', email: 'karanveer.singh@campuspulse.edu', department: 'Mechanical Engineering', year: '3rd Year', studentId: 'CP-2024-0377', avatarColor: '#F97316' },
+  { name: 'Riya Chatterjee', username: 'riya.chatterjee', email: 'riya.chatterjee@campuspulse.edu', department: 'Electronics & Communication', year: '1st Year', studentId: 'CP-2026-0115', avatarColor: '#06B6D4' },
+  { name: 'Pranav Bansal', username: 'pranav.bansal', email: 'pranav.bansal@campuspulse.edu', department: 'Computer Science & Engineering', year: '4th Year', studentId: 'CP-2023-0221', avatarColor: '#4F46E5' },
+  { name: 'Zoya Khan', username: 'zoya.khan', email: 'zoya.khan@campuspulse.edu', department: 'MBA Tech Management', year: '1st Year', studentId: 'CP-2026-0148', avatarColor: '#DB2777' },
 ];
 
 const REVIEWS_POOL = [
@@ -1288,7 +1288,7 @@ async function seedDatabase({ silent = false, skipConnect = false } = {}) {
   const adminUser = await User.create({
     name: 'Dr. Rajesh Verma',
     username: 'admin',
-    email: 'admin@mohandas.edu',
+    email: 'admin@campuspulse.edu',
     password: adminHash,
     role: 'admin',
     department: 'Dean of Student Affairs',
@@ -1300,12 +1300,12 @@ async function seedDatabase({ silent = false, skipConnect = false } = {}) {
 
   // Note: User.insertMany bypasses pre('save'), so passwords are already hashed above!
   const organizersSpec = [
-    { key: 'sarah', name: 'Dr. Sarah Johnson', username: 'dr.sarah', email: 'sarah.johnson@mohandas.edu', department: 'Computer Science & Engineering', avatarColor: '#2563EB', bio: 'Associate Professor & Faculty Lead for Blockchain and Full-Stack Communities.' },
-    { key: 'cultural', name: 'Cultural Committee', username: 'cultural.committee', email: 'cultural@mohandas.edu', department: 'Student Cultural Council', avatarColor: '#7C3AED', bio: 'Official campus cultural board orchestrating festivals, music, and dance showcases.' },
-    { key: 'vikram', name: 'Prof. Vikram Mehta', username: 'prof.vikram', email: 'ai.club@mohandas.edu', department: 'AI & Robotics Lab', avatarColor: '#0891B2', bio: 'Director of the AI, Quantum & Embedded Robotics Research Center.' },
-    { key: 'sports', name: 'Coach Arjun Nair', username: 'coach.arjun', email: 'sports@mohandas.edu', department: 'Department of Physical Education', avatarColor: '#059669', bio: 'Head Athletics Coach managing varsity selections and inter-hostel leagues.' },
-    { key: 'career', name: 'Training & Placement Cell', username: 'placement.cell', email: 'career@mohandas.edu', department: 'Career Development Center', avatarColor: '#4F46E5', bio: 'Connecting students with internships, alumni mentors, and industry hiring drives.' },
-    { key: 'arts', name: 'Fine Arts & Media Guild', username: 'arts.guild', email: 'arts@mohandas.edu', department: 'Fine Arts & Photography Club', avatarColor: '#DB2777', bio: 'Student-led creative collective for photography, theatre, cinema, and studio arts.' },
+    { key: 'sarah', name: 'Dr. Sarah Johnson', username: 'dr.sarah', email: 'sarah.johnson@campuspulse.edu', department: 'Computer Science & Engineering', avatarColor: '#2563EB', bio: 'Associate Professor & Faculty Lead for Blockchain and Full-Stack Communities.' },
+    { key: 'cultural', name: 'Cultural Committee', username: 'cultural.committee', email: 'cultural@campuspulse.edu', department: 'Student Cultural Council', avatarColor: '#7C3AED', bio: 'Official campus cultural board orchestrating festivals, music, and dance showcases.' },
+    { key: 'vikram', name: 'Prof. Vikram Mehta', username: 'prof.vikram', email: 'ai.club@campuspulse.edu', department: 'AI & Robotics Lab', avatarColor: '#0891B2', bio: 'Director of the AI, Quantum & Embedded Robotics Research Center.' },
+    { key: 'sports', name: 'Coach Arjun Nair', username: 'coach.arjun', email: 'sports@campuspulse.edu', department: 'Department of Physical Education', avatarColor: '#059669', bio: 'Head Athletics Coach managing varsity selections and inter-hostel leagues.' },
+    { key: 'career', name: 'Training & Placement Cell', username: 'placement.cell', email: 'career@campuspulse.edu', department: 'Career Development Center', avatarColor: '#4F46E5', bio: 'Connecting students with internships, alumni mentors, and industry hiring drives.' },
+    { key: 'arts', name: 'Fine Arts & Media Guild', username: 'arts.guild', email: 'arts@campuspulse.edu', department: 'Fine Arts & Photography Club', avatarColor: '#DB2777', bio: 'Student-led creative collective for photography, theatre, cinema, and studio arts.' },
   ];
 
   const insertedOrganizers = await User.insertMany(
@@ -1333,7 +1333,7 @@ async function seedDatabase({ silent = false, skipConnect = false } = {}) {
       ...s,
       password: studentHash,
       role: 'student',
-      bio: `${s.year} ${s.department} student at Mohandas College.`,
+      bio: `${s.year} ${s.department} student at CampusPulse University.`,
     }))
   );
 
@@ -1394,7 +1394,7 @@ async function seedDatabase({ silent = false, skipConnect = false } = {}) {
       event: event._id,
       student: student._id,
       status,
-      ticketCode: `MOH-${event.shortCode}-${1000 + idx}`,
+      ticketCode: `CP-${event.shortCode}-${1000 + idx}`,
       certificateCode: withCert ? `CERT-${event.shortCode}-2026-${1000 + idx}` : null,
       registeredAt: regTime,
       checkedInAt: status === 'attended' ? event.date : null,
@@ -1458,7 +1458,7 @@ async function seedDatabase({ silent = false, skipConnect = false } = {}) {
   await Notification.insertMany([
     {
       user: demoStudent._id,
-      title: 'Welcome to Mohandas Event System!',
+      title: 'Welcome to CampusPulse Event System!',
       message: '5 new events were added this week. Check out Blockchain Technology Workshop before seats fill up!',
       type: 'system',
       relatedEvent: insertedEvents[0]._id,
@@ -1504,9 +1504,9 @@ async function seedDatabase({ silent = false, skipConnect = false } = {}) {
     console.log(`- Events created: ${insertedEvents.length}`);
     console.log(`- Registrations created: ${registrationsToInsert.length}`);
     console.log('\nDemo Credentials:');
-    console.log('  Student:   gandharvkrishna94@mohandas.edu / Student@123');
-    console.log('  Organizer: sarah.johnson@mohandas.edu / Organizer@123');
-    console.log('  Admin:     admin@mohandas.edu / Admin@123');
+    console.log('  Student:   gandharvkrishna94@campuspulse.edu / Student@123');
+    console.log('  Organizer: sarah.johnson@campuspulse.edu / Organizer@123');
+    console.log('  Admin:     admin@campuspulse.edu / Admin@123');
   }
 
   return {

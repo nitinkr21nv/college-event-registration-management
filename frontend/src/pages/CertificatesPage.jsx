@@ -34,7 +34,7 @@ export function CertificatesPage({ stats, onViewCertificate, refreshTrigger }) {
             Earned Certificates & Credits
           </h1>
           <p className="text-sm text-slate-500 mt-0.5">
-            Official participation credentials verified by Mohandas College event organizers.
+            Official participation credentials verified by CampusPulse event organizers.
           </p>
         </div>
 

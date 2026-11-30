@@ -22,7 +22,7 @@ export function CertificateModal({ registration, user, onClose }) {
           </div>
 
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-amber-600 mt-5">
-            Mohandas College Event System
+            CampusPulse University Network
           </p>
           <h2 className="text-3xl font-extrabold text-slate-900 mt-2 tracking-tight">
             Certificate of Participation
@@ -33,7 +33,7 @@ export function CertificateModal({ registration, user, onClose }) {
             {user?.name}
           </h3>
           <p className="text-xs text-slate-500 mt-1">
-            {user?.department} • Student ID: {user?.studentId || 'MOH-STUDENT'}
+            {user?.department} • Student ID: {user?.studentId || 'CP-STUDENT'}
           </p>
 
           <p className="text-sm text-slate-600 mt-6 max-w-lg mx-auto leading-relaxed">

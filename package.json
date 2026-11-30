@@ -1,9 +1,10 @@
 {
-  "name": "mohandas-college-event-system",
+  "name": "campuspulse-event-platform",
   "version": "1.0.0",
-  "description": "Assignment 3: Full-Stack College Event & Registration Management System (MERN)",
+  "description": "CampusPulse — University Event & Registration Management Platform",
   "scripts": {
     "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "render-build": "npm --prefix backend install && npm --prefix frontend install && npm --prefix frontend run build",
     "seed": "npm --prefix backend run seed",
     "test": "npm --prefix backend test",
     "build": "npm --prefix frontend run build",

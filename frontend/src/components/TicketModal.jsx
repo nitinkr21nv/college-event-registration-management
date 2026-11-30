@@ -65,7 +65,7 @@ export function TicketModal({ registration, event, user, onClose }) {
             <ShieldCheck className="w-6 h-6 text-emerald-300" />
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-blue-100">
-                Mohandas Event Pass
+                CampusPulse Event Pass
               </p>
               <h3 className="text-base font-bold">Official Entry Ticket</h3>
             </div>

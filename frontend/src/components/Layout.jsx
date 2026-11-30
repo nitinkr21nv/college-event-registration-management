@@ -64,8 +64,8 @@ export function Layout({
           <GraduationCap className="w-5 h-5" />
         </div>
         <div className="min-w-0">
-          <h1 className="text-sm font-bold text-slate-900 leading-tight">Mohandas</h1>
-          <p className="text-xs text-slate-400 font-medium">Event System</p>
+          <h1 className="text-sm font-bold text-slate-900 leading-tight">CampusPulse</h1>
+          <p className="text-xs text-slate-400 font-medium">Event Hub</p>
         </div>
       </div>
 
