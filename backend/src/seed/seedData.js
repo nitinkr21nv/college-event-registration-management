@@ -1285,18 +1285,20 @@ async function seedDatabase({ silent = false, skipConnect = false } = {}) {
     bcrypt.hash('Student@123', salt),
   ]);
 
-  const adminUser = await User.create({
-    name: 'Dr. Rajesh Verma',
-    username: 'admin',
-    email: 'admin@campuspulse.edu',
-    password: adminHash,
-    role: 'admin',
-    department: 'Dean of Student Affairs',
-    year: 'Administration',
-    studentId: 'ADMIN-001',
-    avatarColor: '#4F46E5',
-    bio: 'Dean of Student Affairs overseeing campus clubs, technical fests, and academic workshops.',
-  });
+  const [adminUser] = await User.insertMany([
+    {
+      name: 'Dr. Rajesh Verma',
+      username: 'admin',
+      email: 'admin@campuspulse.edu',
+      password: adminHash,
+      role: 'admin',
+      department: 'Dean of Student Affairs',
+      year: 'Administration',
+      studentId: 'ADMIN-001',
+      avatarColor: '#4F46E5',
+      bio: 'Dean of Student Affairs overseeing campus clubs, technical fests, and academic workshops.',
+    },
+  ]);
 
   // Note: User.insertMany bypasses pre('save'), so passwords are already hashed above!
   const organizersSpec = [

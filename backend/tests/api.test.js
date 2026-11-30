@@ -309,6 +309,28 @@ async function runTests() {
       assert.equal(okCancel.data.registration.status, 'cancelled');
     });
 
+    await test('16. Admin login & GET /api/admin/analytics + /api/admin/users succeed', async () => {
+      const loginRes = await req('/auth/login', {
+        method: 'POST',
+        body: JSON.stringify({ email: 'admin@campuspulse.edu', password: 'Admin@123' }),
+      });
+      assert.equal(loginRes.status, 200);
+      assert.equal(loginRes.data.user.role, 'admin');
+      const adminToken = loginRes.data.token;
+
+      const analyticsRes = await req('/admin/analytics', {
+        headers: { Authorization: `Bearer ${adminToken}` },
+      });
+      assert.equal(analyticsRes.status, 200);
+      assert.ok(analyticsRes.data.analytics.events.total >= 60);
+
+      const usersRes = await req('/admin/users', {
+        headers: { Authorization: `Bearer ${adminToken}` },
+      });
+      assert.equal(usersRes.status, 200);
+      assert.ok(usersRes.data.users.length >= 28);
+    });
+
     console.log(`\nAll ${passed} integration test suites passed!\n`);
   } finally {
     // Cleanup temporary test documents
