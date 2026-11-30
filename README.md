@@ -1,5 +1,9 @@
 # CampusPulse — University Event & Registration Platform
 
+**Live Website:** [https://campuspulse-events.onrender.com](https://campuspulse-events.onrender.com)
+
+> **Quick Access for Evaluators:** Open the live site above and use the **Instant Role Preview** buttons (**Student**, **Organizer**, or **Admin**) on the login screen—or sign up as a new student. *(Note: On free cloud hosting, the first request after 15 minutes of inactivity may take ~30 seconds to wake up.)*
+
 A full-stack web platform where university administrators and event organizers create and manage campus events, and students discover events, register with live seat & deadline validation, obtain QR entry passes, earn learning hours & certificates, and manage bookings.
 
 ## Key Features
