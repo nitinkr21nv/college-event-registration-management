@@ -1,4 +1,4 @@
-# CampusPulse — University Event & Registration Platform
+# CampusPulse - University Event & Registration Platform
 
 **Live Website:** [https://campuspulse-events.onrender.com](https://campuspulse-events.onrender.com)
 
